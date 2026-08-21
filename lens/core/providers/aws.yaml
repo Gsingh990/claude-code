@@ -1,0 +1,16 @@
+name: aws
+capabilities:
+  compute_runtime: agentcore   # EKS via one Helm chart
+  event_bus: eventbridge
+  queue: sqs
+  object_store: s3
+  state_store: dynamodb
+  vector_store: opensearch
+  secret_store: secrets-manager
+  identity: iam-assume-role
+  model: bedrock
+  cost: cost-explorer
+  inventory: aws-describe
+  host_collector: ssm-agentless   # read-only WinRM/SSH; no agent installed
+  audit: cloudtrail-sink
+  cicd: github-actions

@@ -1,0 +1,22 @@
+[project]
+name = "lens"
+version = "0.1.0"
+description = "Cloud Lifecycle Remediation — cloud-agnostic EOL/EOS + license discovery and human-approved remediation."
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5", "mypy>=1.10", "pytest>=8.0", "pytest-cov>=5.0"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["core", "adapters", "agents", "tests"]
+
+[tool.pytest.ini_options]
+addopts = "--cov=core --cov=adapters --cov-fail-under=80"
+testpaths = ["tests"]

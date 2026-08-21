@@ -1,0 +1,16 @@
+name: azure
+capabilities:
+  compute_runtime: aks
+  event_bus: eventgrid
+  queue: service-bus
+  object_store: blob
+  state_store: cosmosdb
+  vector_store: ai-search
+  secret_store: key-vault
+  identity: entra-managed-identity
+  model: azure-openai
+  cost: cost-management
+  inventory: azure-resource-graph
+  host_collector: winrm-ssh
+  audit: monitor-sink
+  cicd: github-actions

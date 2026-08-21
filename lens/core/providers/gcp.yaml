@@ -1,0 +1,16 @@
+name: gcp
+capabilities:
+  compute_runtime: gke
+  event_bus: eventarc
+  queue: pubsub
+  object_store: gcs
+  state_store: firestore
+  vector_store: vertex
+  secret_store: secret-manager
+  identity: workload-identity
+  model: vertex
+  cost: billing-export
+  inventory: cloud-asset-inventory
+  host_collector: winrm-ssh
+  audit: cloud-logging-sink
+  cicd: cloud-build

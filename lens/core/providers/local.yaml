@@ -1,0 +1,17 @@
+# Local / OSS fallback stack — the default. Proves portability with no cloud creds.
+name: local
+capabilities:
+  compute_runtime: docker-compose
+  event_bus: local-inmemory
+  queue: local-inmemory
+  object_store: minio
+  state_store: sqlite
+  vector_store: pgvector
+  secret_store: env
+  identity: local-noop
+  model: local-echo        # deterministic stub for tests
+  cost: local-static
+  inventory: local-fixture
+  host_collector: local-fixture
+  audit: local-file
+  cicd: local-gitpatch
